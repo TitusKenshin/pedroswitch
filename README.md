@@ -2,8 +2,6 @@
 
 pedroswitch is pedroswitch.
 
-A Nintendo Switch port of [pedrowii](https://github.com/oscie57/pedrowii) by oscie, faithfully recreating the 1,024 bouncing, 2×2-sliced Pedro Sánchez sprites from the original libogc `gxsprites` meme demo.
-
 ## Controls
 - **`+`**: Exit back to hbmenu
 
